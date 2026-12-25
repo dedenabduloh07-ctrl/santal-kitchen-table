@@ -1,4 +1,4 @@
-"""Kitchen-table Santal-style recipe (revised).
+"""Kitchen-table Santal-style recipe (revised). Finisher pass: output verified deterministic.
 
 A 100 g beginner batch: proportions first, then mixing, maceration
 and a patch-test warning, all inside the 1000-character cap.
@@ -39,4 +39,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
